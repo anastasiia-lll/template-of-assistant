@@ -38,7 +38,7 @@ python3 registry/registry.py list           # усе відкрите, за ст
 
 ## 2. Канал пари і щоденний підсумок асистента
 
-Читай **лише** канал пари `{{SLACK_CHANNEL}}` (`slack.channel_id` з `config/instance.json`) за
+Читай **лише** канал пари `Minty&Me` (`slack.channel_id` з `config/instance.json`) за
 сьогодні, з тредами. Інші канали й DM не читаються.
 
 **Щоденний підсумок** `[підсумок]` агент асистента публікує до `/close-day` менеджера — правила

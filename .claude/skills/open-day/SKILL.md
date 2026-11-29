@@ -43,7 +43,7 @@ ToolSearch: select:mcp__claude_ai_Google_Calendar__list_events,mcp__claude_ai_Sl
 
 ## 2. Канал пари з моменту закриття
 
-Читай **лише** канал пари `{{SLACK_CHANNEL}}` — `slack.channel_id` з `config/instance.json`
+Читай **лише** канал пари `Minty&Me` — `slack.channel_id` з `config/instance.json`
 (якщо порожній — знайди канал за `slack.channel_name` і скажи менеджеру вписати id у конфіг).
 Жодних інших каналів, DM чи пошуку по workspace. Вікно — від часу останнього `/close-day`
 (дата handoff) до зараз; треди з новими відповідями читай через `slack_read_thread`.

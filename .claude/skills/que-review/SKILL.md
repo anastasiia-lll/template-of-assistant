@@ -33,7 +33,7 @@ description: Показати чергу вичитки й погоджень м
   `close W<N> --note "..."`, лише на його слово.
 - Правки: `registry.py note W<N> "правки менеджера: …"`, пункт лишається в черзі до нової версії.
 - Якщо правки чи погодження стосуються роботи асистента — передай їх у канал пари
-  `{{SLACK_CHANNEL}}` за `protocols/channel-protocol.md` (формат передачі —
+  `Minty&Me` за `protocols/channel-protocol.md` (формат передачі —
   `protocols/handoff-contract.md`).
 - Після змін — `python3 registry/registry.py render` (нічого не робить, якщо дошка вимкнена) і
   повтори `/que-review`, щоб показати, що лишилось.

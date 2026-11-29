@@ -17,7 +17,7 @@
 
 З повагою,
 `<ім'я>`
-Executive Support · {{MANAGER_NAME}}
+Executive Support · Anastasiia
 `<контакт>`
 
 ---

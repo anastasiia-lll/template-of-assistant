@@ -19,10 +19,10 @@
 2. Замінити плейсхолдери `{{…}}` у markdown-файлах:
    ```bash
    grep -rl '{{' --include='*.md' . | xargs sed -i '' \
-     -e 's/{{MANAGER_NAME}}/Олена Приклад/g' -e 's/{{MANAGER_SHORT}}/Олена/g' \
-     -e 's/{{ASSISTANT_NAME}}/Марко Приклад/g' \
-     -e 's/{{MANAGER_AGENT}}/Агент·Олена/g' -e 's/{{ASSISTANT_AGENT}}/Агент·Марко/g' \
-     -e 's/{{SLACK_CHANNEL}}/#exec-olena/g' -e 's/{{TIMEZONE}}/Europe\/Kyiv/g'
+     -e 's/Anastasiia/Олена Приклад/g' -e 's/Anastasi/Олена/g' \
+     -e 's/Minty/Марко Приклад/g' \
+     -e 's/Anastasi/Агент·Олена/g' -e 's/Minty/Агент·Марко/g' \
+     -e 's/Minty&Me/#exec-olena/g' -e 's/Europe/Kyiv/Europe\/Kyiv/g'
    grep -rn '{{' . --include='*.md'   # має бути порожньо
    ```
    (На Linux — `sed -i` без `''`.)

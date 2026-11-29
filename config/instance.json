@@ -1,8 +1,8 @@
 {
-  "manager":   {"name": "{{MANAGER_NAME}}", "short": "{{MANAGER_SHORT}}"},
-  "assistant": {"name": "{{ASSISTANT_NAME}}"},
-  "agents":    {"manager": "{{MANAGER_AGENT}}", "assistant": "{{ASSISTANT_AGENT}}"},
-  "slack":     {"channel_name": "{{SLACK_CHANNEL}}", "channel_id": ""},
+  "manager":   {"name": "Anastasiia", "short": "Anastasi"},
+  "assistant": {"name": "Minty"},
+  "agents":    {"manager": "Anastasi", "assistant": "Minty"},
+  "slack":     {"channel_name": "Minty&Me", "channel_id": "C0CNP1PBM7A"},
   "timezone":  "Europe/Kyiv",
   "calendar_id": "primary",
   "board": {
