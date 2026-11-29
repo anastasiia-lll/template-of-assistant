@@ -1,0 +1,15 @@
+{
+  "manager":   {"name": "{{MANAGER_NAME}}", "short": "{{MANAGER_SHORT}}"},
+  "assistant": {"name": "{{ASSISTANT_NAME}}"},
+  "agents":    {"manager": "{{MANAGER_AGENT}}", "assistant": "{{ASSISTANT_AGENT}}"},
+  "slack":     {"channel_name": "{{SLACK_CHANNEL}}", "channel_id": ""},
+  "timezone":  "Europe/Kyiv",
+  "calendar_id": "primary",
+  "board": {
+    "enabled": false,
+    "project_id": "", "field_status": "", "field_when": "", "field_due": "",
+    "status_options": {"new": "", "open": "", "waiting": "", "done": ""},
+    "when_today": "", "when_week": ""
+  },
+  "features": {"judge": false, "levels_ab": false, "shadow_mode": false, "digest_hours": []}
+}

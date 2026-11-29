@@ -1,0 +1,22 @@
+# Чутливі дані — НІКОЛИ не комітити
+_private/
+receipts/
+*.local
+*.local.*
+
+# Скани й документи
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+
+# Системне
+.DS_Store
+Thumbs.db
+__pycache__/
+.pytest_cache/
+
+# registry.py: write lock and leftover temp files from an interrupted atomic write
+registry/items.jsonl.lock
+registry/.*.tmp
